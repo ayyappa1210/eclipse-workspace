@@ -1,0 +1,27 @@
+package com.thread.demo;
+class Table_A {
+	public void printable(int n) {
+		synchronized(this) {
+			System.out.println("Thread Name:"+Thread.currentThread().getName());
+			for(int i=1;i<=5;i++) {
+				System.out.println(n * i);
+				try {
+					Thread.sleep(1000);
+				} catch (InterruptedException e) {
+					// TODO Auto-generated catch block
+					System.out.println(e);
+				}
+			}
+		}
+	}
+}
+class Thread3 extends Thread {
+	private table_A t;
+	
+}
+public class ThreadDemo8 {
+	public static void main(String[] args) {
+		
+	}
+
+}

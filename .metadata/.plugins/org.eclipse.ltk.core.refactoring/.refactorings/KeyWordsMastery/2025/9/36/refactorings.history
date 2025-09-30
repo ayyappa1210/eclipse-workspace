@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;&apos; to &apos;com.superkeyword.demo.Animal&apos;&#x0D;&#x0A;- Original project: &apos;KeyWordsMastery&apos;&#x0D;&#x0A;- Destination element: &apos;com.superkeyword.demo.Animal&apos;&#x0D;&#x0A;- Original element: &apos;com.superkeyword.demo.Animal&apos;" description="Copy type" destination="/src&lt;com.superkeyword.demo{SuperKeywordDemo.java[Animal" element1="/src&lt;com.superkeyword.demo{SuperKeywordDemo.java[Animal" flags="589830" id="org.eclipse.jdt.ui.copy" members="1" policy="org.eclipse.jdt.ui.copyMembers" stamp="1757064396691" version="1.0"/>
+</session>

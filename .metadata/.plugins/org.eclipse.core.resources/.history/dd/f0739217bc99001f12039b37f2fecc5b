@@ -1,0 +1,36 @@
+package com.java.oops;
+
+import java.util.List;
+
+class Department {
+	private int id;
+	private String name;
+	private List<Employee> empList;
+	public Department(int id, String name) {
+		super();
+		this.id = id;
+		this.name = name;
+	}
+	
+	
+}
+class Employee {
+	private int id;
+	private String name;
+	private Department department;
+	public Employee(int id, String name) {
+		super();
+		this.id = id;
+		this.name = name;
+	}
+	
+	
+}
+public class OneToManyDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
